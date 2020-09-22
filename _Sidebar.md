@@ -1,0 +1,7 @@
+- [Intro](#intro)
+- [Installation](#installation)
+- [Usage](#usage)
+    - [Check Parameters Type](#check-parameters-type)
+    - [Check Return Type](#check-return-type)
+    - [Overloading](#overloading)
+    - [Mocking functions](#mocking-functions)
