@@ -1,15 +1,3 @@
-# DecoratorUtilities
-
-## Menu
-
-- [Intro](#intro)
-- [Installation](#installation)
-- [Usage](#usage)
-    - [Check Parameters Type](#check-parameters-type)
-    - [Check Return Type](#check-return-type)
-    - [Overloading](#overloading)
-    - [Mocking functions](#mocking-functions)
-
 ## Intro
 DecoratorUtilities is a python library to user type guard utilities 
 to check parameters and return type, allow function overloading 
